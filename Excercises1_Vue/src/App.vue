@@ -23,6 +23,14 @@
     'Pera',
     'Naranja'
   ]
+  
+  const lenguajes =
+  [
+    'HTML',
+    'CSS',
+    'JavaScript'
+  ]
+  const indice = ref(0);
 
 </script>
 
@@ -61,12 +69,21 @@
   <p>Estado: {{ acepta }}</p>
 
   <h1>Excercise 8</h1>
-
-  <ol>
-    <li v-for="nombre in frutas">
-      {{ nombre }}
+  <ul>
+    <li v-for="fruta in frutas">
+      {{ fruta }}
     </li>
-  </ol>
+  </ul>
+
+  <h1>Excercise 9</h1>
+  <ul>
+    <li v-for="(lenguaje, indice) in lenguajes">
+      {{ lenguaje }} {{ indice++ }}
+    </li>
+  </ul>
+
+  <h1>Excercise 10</h1>
+  <p></p>
 
 </template>
 
