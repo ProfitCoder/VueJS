@@ -3,6 +3,7 @@
   import { ref } from 'vue';
 
   //Variables
+  var visibilidad = ref(false);
   const nombre  = "ProderDev"
   const anio = 2026
   const precioBase = 78
@@ -31,6 +32,12 @@
     'JavaScript'
   ]
   const indice = ref(0);
+
+
+  function cambiarvisibilidad()
+  {
+    visibilidad.value = !visibilidad.value;
+  }
 
 </script>
 
@@ -84,6 +91,24 @@
 
   <h1>Excercise 10</h1>
   <p></p>
+
+
+
+
+
+
+
+  <h1>Otros ejemplos de clase</h1>
+
+  <button @click="cambiarvisibilidad">Pulsa</button>
+
+  <div v-if="visibilidad">
+    <p>Se muestra porque visibilidad es true</p>
+  </div>
+
+  <div v-else>
+    <p>si ves esto ahora visibilidad es false</p>
+  </div>
 
 </template>
 
